@@ -121,7 +121,7 @@ secchi_cedar <- secchi_cedar %>%
   ) %>%
   drop_na(secchi)
 
-# 2. Generate plot
+
 ggplot(secchi_cedar, aes(x = date, y = secchi)) +
   # Points for individual samples
   geom_point(color = "#005a32", alpha = 0.6, size = 2) +

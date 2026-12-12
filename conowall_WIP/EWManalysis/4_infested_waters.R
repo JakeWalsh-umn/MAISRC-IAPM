@@ -23,12 +23,14 @@ library(strucchange)
 # Click the down arrow by the line number next to "Data ..." to hide/show
 # the code for downloading and updating the infested waters data used here.
 
+# UPDATE WITH BEATING THE SPREAD DATA
+
 # Infested Waters URL
 url_iw <- "https://files.dnr.state.mn.us/eco/invasives/infested-waters.xlsx"
 
 # Path to where I want data stored
 main_dir <- getwd()
-data_path <- "Infested Waters Data/"
+data_path <- "data/Infested Waters Data/"
 
 # Create a folder to store infested waters data downloads
 if(!file.exists(data_path)){

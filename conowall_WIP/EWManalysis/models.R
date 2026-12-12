@@ -1,4 +1,3 @@
-# This script shows the models as of 9/21/2026
 
 # ordered factor models
 

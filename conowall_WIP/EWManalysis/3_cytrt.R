@@ -3,14 +3,14 @@
 #create unique IDs for PI surveys
 MN_foo <- MN_foo %>%
   mutate(
-    #survey_id = row_number(),
+    survey_id = row_number(),
     year = year(SURVEY_START)
   ) 
 
 EWM_trts <- MN_trts_acre %>%
   filter(species_code == "EWM") %>%
-  mutate(start_date   = mdy(start_date),
-         end_date   = mdy(end_date)) %>%
+  mutate(start_date   = ymd(start_date),
+         end_date   = ymd(end_date)) %>%
   filter(!is.na(start_date))
 
 # start building out the treatment history matrix using confirmed treatments ----

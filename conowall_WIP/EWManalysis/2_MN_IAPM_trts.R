@@ -2,7 +2,7 @@
 # this script mainly updates the all_tx_clean dataset to have complete data for models
 
 # NOTE: eventually replace this with a call to run the script that produces the csv.
-MN_trts <- read.csv('outputdata/all_IAPM_treatments.csv')
+MN_trts <- read.csv('conowall_WIP/outputdata/all_IAPM_treatments.csv')
 
 no_data <- c(
   0, 0.0,            
@@ -28,8 +28,8 @@ lz_df <- lake_attribute_df %>%
   summarise(across(2, sum, na.rm = TRUE))
 
 # this line won't be needed once I update the original code for all_IAPM_treatments
-MN_trts <- MN_trts %>% 
-  dplyr::select(-c(lake_LZ_acres, prcnt_LZ))
+#MN_trts <- MN_trts %>% 
+#  dplyr::select(-c(lake_LZ_acres, prop_lz_trt))
 
 # load permit data so we can grab the permit approved acres
 apm_iapm_permits <- read.csv('data/apm_iapm_permit_detail.csv')
@@ -80,7 +80,7 @@ MN_trts <- MN_trts %>%
  # )
 
 MN_trts <- MN_trts %>% 
-  mutate(p.area = case_when(
+  mutate(p.tx.area = case_when(
     # If either columns value is in your no_data list
     treatment_size %in% no_data | yr_approved_acres %in% no_data ~ NA_real_,
     
@@ -93,6 +93,7 @@ MN_trts <- MN_trts %>%
   left_join(lz_df, by = c("DOW_parent")
   )
 
+# NOTE: change this to prop
 # calculate percent littoral zone treated using actual or permitted treated acres
 MN_trts <- MN_trts %>%
   mutate(
@@ -128,10 +129,9 @@ MN_trts <- MN_trts %>%
 )
 
 # filter out rows that don't have enough data to calculate % littoral treated
-MN_trts_acre <- MN_trts %>% 
   filter(!(prcnt_LZ %in% no_data))
 
 MN_trts %>%
-  write_csv("outputdata/iapm_treatments.csv")
+  write_csv("conowall_WIP/outputdata/iapm_treatments.csv")
 
 

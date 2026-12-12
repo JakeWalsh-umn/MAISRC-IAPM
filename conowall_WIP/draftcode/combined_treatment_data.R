@@ -1,5 +1,5 @@
 # This is the second version of combined_treatment_data.R
-# last updated 6/30/2026
+# last updated 12/10/2026
 # refer to IAPM TxData Cleaning Manual for next steps for improving this script.
 
 
@@ -71,7 +71,7 @@ iapm_permits <- apm_iapm_permits %>%
 # left join by permit number and keep the permit DOW and treatment_method
 # NOTE: the treatment method from permit may not be accurate until we get the new data
 iapm_annual_survey <- iapm_annual_survey %>%
-  left_join(iapm_permits %>% select(DOW = water_resource_numbers, lk_name = water_resource_names, permit_number, 
+  left_join(iapm_permits %>% select(dow = water_resource_numbers, lk_name = water_resource_names, permit_number, 
                                         tx_method_permit = treatment_method), by = "permit_number")
 
 # STEP 4
@@ -321,7 +321,7 @@ rule1_data <- surveys_long %>%
   group_by(treatment_id, treatment_group) %>%
   
   mutate(
-    collapsed_string = paste(as.character(parsed_date), collapse = ", ")collapsed_string = paste(as.character(parsed_date), collapse = ", ")
+    collapsed_string = paste(as.character(parsed_date), collapse = ", ")
   ) %>%
   
   # only keep one row, because above steps created as many rows as dates in a treatment group
@@ -510,7 +510,7 @@ surveys_dedup <- surveys_long_working %>%
 
 # STEP 15
 #### run the PAR script "IAPM_PARs_clean.R" ####
-source(here::here("draftcode", "IAPM_PARs_clean.R"))
+source(here::here("conowall_WIP/draftcode", "IAPM_PARs_clean.R"))
 
 # STEP 16
 # add columns to refer to additional details
@@ -701,18 +701,19 @@ pars_tx_details <- pars_tx_details %>%
 
 # add lakes and DOW id
 # NOTE: this step shouldn't be necessary but I accidentally dropped these data earlier
+# add lakes and DOW id
 all_tx_clean <- all_tx_clean %>%
   left_join(
-    apm_iapm_permits %>%
-      distinct(permit_number, .keep_all = TRUE) %>%
+    iapm_permits %>%
       select(
         permit_number, 
         lake_name = water_resource_names, 
-        DOW = water_resource_numbers,
+        dow = water_resource_numbers,
         target_species = species
       ),
     by = "permit_number"
-  )
+  ) %>%
+  mutate(dow = as.character(dow))
 
 # Add littoral zone data
 lake_attribute_df <- read.csv('data/MN_lake_basin_littoral_zone_15_ft_std.csv', colClasses = c(DOWLKNUM = "character"))
@@ -724,20 +725,17 @@ all_tx_clean <- all_tx_clean %>%
         DOWLKNUM,
         LK_LZACRES
       ),
-    by = c("DOW" = "DOWLKNUM")
+    by = c("dow" = "DOWLKNUM")
   )
 
 all_tx_clean <- all_tx_clean %>%
   mutate(
-    lake_LZ_acres = LK_LZACRES,
-    prcnt_LZ = case_when(
-      # If either columns value is in your no_data list
+    lake_lz_acres = LK_LZACRES,
+    prop_lz_trt = case_when(
       treatment_size %in% no_data | LK_LZACRES %in% no_data ~ NA_real_,
-      
-      # Otherwise, calculate percent and round to 4 decimal places
       TRUE ~ round(treatment_size / LK_LZACRES, digits = 4)
     )
-  )%>% 
+  ) %>% 
   select(-c(LK_LZACRES))
 
 # invasive species reference table where each possible IAPM species has a code
@@ -758,37 +756,37 @@ species_reference <- tibble::tribble(
   "NULL",                        "UNKNOWN"
 )
 
-# Right now this uses the permit species for all rows, but I could prioritize the PAR species when it exists. 
 all_tx_clean <- all_tx_clean %>%
   mutate(
-    #Split the text strings into a list of individual species
     species_list = str_split(target_species, ";\\s*"),
-    
-    # compare list to the reference table
     species_code = map_chr(species_list, function(x) {
-      # Use match() to find the single-species codes from our reference
       matched_codes <- species_reference$code[match(x, species_reference$species_name)]
-      
       matched_codes <- coalesce(matched_codes, "NA")
-      
-      # combine species that are listed in the same row into comma separated list. 
       paste(matched_codes, collapse = ", ")
     })
   ) %>%
-  
   select(-c(species_list, target_species))
 
+all_tx_clean <- all_tx_clean %>% 
+  mutate(across(where(is.character), ~ na_if(str_trim(.), ""))) %>%
+  relocate(dow, .after = permit_number) %>%
+  mutate(
+    dow_parent = str_replace(dow, "\\d{2}$", "00"),
+    .after = dow
+  )
 
-#export data: 
+# export data: 
 all_tx_clean %>%
-  write_csv("outputdata/all_IAPM_treatments.csv")
+  write_csv("conowall_WIP/outputdata/iapm_treatments.csv")
 
 pars_tx_details %>%
-  write_csv("outputdata/IAPM_PAR_details.csv")
+  write_csv("conowall_WIP/outputdata/IAPM_PAR_details.csv")
 
 survey_tx_details %>%
-  write_csv("outputdata/survey_tx_details.csv")
+  write_csv("conowall_WIP/outputdata/survey_tx_details.csv")
 
-
+# quick fix code
+#all_tx_clean <- all_tx_clean %>% 
+#  rename(prop_lz_trt = prcnt_LZ)
 
 

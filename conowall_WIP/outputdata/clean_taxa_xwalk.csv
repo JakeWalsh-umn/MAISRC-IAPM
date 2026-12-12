@@ -1,0 +1,267 @@
+"","TAXON","Explanation","Taxonomic","VEGETATION_ID","ORIGIN","MC_groups","is_submersed","is_native"
+"1","acorus_americanus",NA,"Y","E","native",NA,FALSE,TRUE
+"2","acorus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"3","algae",NA,"Y","A","native",NA,FALSE,TRUE
+"4","alisma_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"5","alisma_triviale",NA,"Y","E","native",NA,FALSE,TRUE
+"6","alnus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"7","andromeda_polifolia",NA,"Y","WE","native",NA,FALSE,TRUE
+"8","aquatic_moss","Generally Drepanocladus sp or Fontinalis sp","Y","SV_M","native","aquatic_mosses_grp",TRUE,TRUE
+"9","asclepias_incarnata",NA,"Y","WE","native",NA,FALSE,TRUE
+"10","asteraceae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"11","azolla_microphylla",NA,"Y","FF","native",NA,FALSE,TRUE
+"12","betula_pumila",NA,"Y","WE","native",NA,FALSE,TRUE
+"13","bidens_beckii",NA,"Y","SV","native",NA,TRUE,TRUE
+"14","bidens_cernua",NA,"Y","WE","native",NA,FALSE,TRUE
+"15","bidens_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"16","bolboschoenus_fluviatilis",NA,"Y","E","native",NA,FALSE,TRUE
+"17","bolboschoenus_maritimus",NA,"Y","E","native",NA,FALSE,TRUE
+"18","boltonia_asteroides",NA,"Y","WE","native",NA,FALSE,TRUE
+"19","brasenia_schreberi",NA,"Y","F","native",NA,FALSE,TRUE
+"20","butomus_umbellatus",NA,"Y","E","nonnative",NA,FALSE,FALSE
+"21","calamagrostis_canadensis",NA,"Y","WE","native",NA,FALSE,TRUE
+"22","calla_palustris",NA,"Y","E","native",NA,FALSE,TRUE
+"23","callitriche_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"24","caltha_palustris",NA,"Y","WE","native",NA,FALSE,TRUE
+"25","carex_aquatilis",NA,"Y","WE","native",NA,FALSE,TRUE
+"26","carex_comosa",NA,"Y","WE","native",NA,FALSE,TRUE
+"27","carex_lacustris",NA,"Y","WE","native",NA,FALSE,TRUE
+"28","carex_pellita",NA,"Y","WE","native",NA,FALSE,TRUE
+"29","carex_scoparia",NA,"Y","WE","native",NA,FALSE,TRUE
+"30","carex_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"31","carex_stricta",NA,"Y","WE","native",NA,FALSE,TRUE
+"32","ceratophyllum_demersum",NA,"Y","SV","native",NA,TRUE,TRUE
+"33","ceratophyllum_echinatum",NA,"Y","SV","native",NA,TRUE,TRUE
+"34","ceratophyllum_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"35","chamaedaphne_calyculata",NA,"Y","WE","native",NA,FALSE,TRUE
+"36","chara_braunii",NA,"Y","SA_C","native",NA,TRUE,TRUE
+"37","chara_canescens",NA,"Y","SA_C","native",NA,TRUE,TRUE
+"38","chara_contraria",NA,"Y","SA_C","native",NA,TRUE,TRUE
+"39","chara_globularis",NA,"Y","SA_C","native",NA,TRUE,TRUE
+"40","chara_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SA_C","native",NA,TRUE,TRUE
+"41","characeae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","SA_C","native",NA,TRUE,TRUE
+"42","cicuta_maculata",NA,"Y","WE","native",NA,FALSE,TRUE
+"43","cicuta_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"44","cladophora_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","A","native",NA,FALSE,TRUE
+"45","comarum_palustre",NA,"Y","WE","native",NA,FALSE,TRUE
+"46","cyanobacteria",NA,"Y","A","native",NA,FALSE,TRUE
+"47","cyperaceae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"48","cyperus_esculentus",NA,"Y","WE","native",NA,FALSE,TRUE
+"49","cyperus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"50","decodon_verticillatus",NA,"Y","E","native",NA,FALSE,TRUE
+"51","drepanocladus_aduncus",NA,"Y","SV_M","native",NA,TRUE,TRUE
+"52","drepanocladus_or_fontinalis_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV_M","native",NA,TRUE,TRUE
+"53","drepanocladus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV_M","native","aquatic_mosses_grp",TRUE,TRUE
+"54","dulichium_arundinaceum",NA,"Y","WE","native",NA,FALSE,TRUE
+"55","elatine_minima",NA,"Y","SV","native",NA,TRUE,TRUE
+"56","elatine_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"57","eleocharis_acicularis",NA,"Y","SV","native",NA,TRUE,TRUE
+"58","eleocharis_erythropoda",NA,"Y","E","native",NA,FALSE,TRUE
+"59","eleocharis_palustris",NA,"Y","E","native",NA,FALSE,TRUE
+"60","eleocharis_robbinsii",NA,"Y","SV","native",NA,TRUE,TRUE
+"61","eleocharis_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"62","eleocharis_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"63","elodea_canadensis",NA,"Y","SV","native","elodea_sp_grp",TRUE,TRUE
+"64","elodea_nuttallii",NA,"Y","SV","native",NA,TRUE,TRUE
+"65","elodea_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native","elodea_sp_grp",TRUE,TRUE
+"66","elymus_virginicus",NA,"Y","WE","native",NA,FALSE,TRUE
+"67","equisetum_fluviatile",NA,"Y","E","native",NA,FALSE,TRUE
+"68","equisetum_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"69","eragrostis_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"70","eriocaulon_aquaticum",NA,"Y","SV","native",NA,TRUE,TRUE
+"71","eupatorium_perfoliatum",NA,"Y","WE","native",NA,FALSE,TRUE
+"72","eutrochium_dubium",NA,"Y","WE","native",NA,FALSE,TRUE
+"73","eutrochium_maculatum",NA,"Y","WE","native",NA,FALSE,TRUE
+"74","eutrochium_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"75","fontinalis_antipyretica",NA,"Y","SV_M","native","aquatic_mosses_grp",TRUE,TRUE
+"76","fontinalis_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV_M","native","aquatic_mosses_grp",TRUE,TRUE
+"77","fontinalis_sullivantii",NA,"Y","SV_M","native",NA,TRUE,TRUE
+"78","freshwater_sponge","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","N","native",NA,FALSE,TRUE
+"79","glyceria_borealis",NA,"Y","WE","native",NA,FALSE,TRUE
+"80","glyceria_canadensis",NA,"Y","WE","native",NA,FALSE,TRUE
+"81","heteranthera_dubia",NA,"Y","SV","native",NA,TRUE,TRUE
+"82","heteranthera_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"83","hippuris_vulgaris",NA,"Y","SV","native",NA,TRUE,TRUE
+"84","hydrocotyle_ranunculoides",NA,"Y","F","native",NA,FALSE,TRUE
+"85","hypericum_ellipticum",NA,"Y","WE","native",NA,FALSE,TRUE
+"86","hypericum_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"87","impatiens_capensis",NA,"Y","WE","native",NA,FALSE,TRUE
+"88","impatiens_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"89","iris_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"90","iris_pseudacorus",NA,"Y","E","nonnative",NA,FALSE,FALSE
+"91","iris_versicolor",NA,"Y","E","native",NA,FALSE,TRUE
+"92","iris_virginica",NA,"Y","E","native",NA,FALSE,TRUE
+"93","isoetes_echinospora",NA,"Y","SV","native",NA,TRUE,TRUE
+"94","isoetes_lacustris",NA,"Y","SV","native",NA,TRUE,TRUE
+"95","isoetes_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"96","juncus_balticus",NA,"Y","WE","native",NA,FALSE,TRUE
+"97","juncus_canadensis",NA,"Y","WE","native",NA,FALSE,TRUE
+"98","juncus_effusus",NA,"Y","WE","native",NA,FALSE,TRUE
+"99","juncus_pelocarpus",NA,"Y","WE","native",NA,FALSE,TRUE
+"100","juncus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"101","lamiaceae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"102","leersia_oryzoides",NA,"Y","WE","native",NA,FALSE,TRUE
+"103","lemna_gibba",NA,"Y","FF","native",NA,FALSE,TRUE
+"104","lemna_minor",NA,"Y","FF","native",NA,FALSE,TRUE
+"105","lemna_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","FF","native",NA,FALSE,TRUE
+"106","lemna_trisulca",NA,"Y","FF","native",NA,FALSE,TRUE
+"107","lemna_turionifera",NA,"Y","FF","native",NA,FALSE,TRUE
+"108","lemnaceae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","FF","native",NA,FALSE,TRUE
+"109","littorella_uniflora",NA,"Y","SV","native",NA,TRUE,TRUE
+"110","lobelia_dortmanna",NA,"Y","SV","native",NA,TRUE,TRUE
+"111","ludwigia_palustris",NA,"Y","WE","native",NA,FALSE,TRUE
+"112","lychnothamnus_barbatus",NA,"Y","SA_C","native",NA,TRUE,TRUE
+"113","lycopus_americanus",NA,"Y","WE","native",NA,FALSE,TRUE
+"114","lysimachia_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"115","lysimachia_terrestris",NA,"Y","WE","native",NA,FALSE,TRUE
+"116","lythrum_salicaria",NA,"Y","WE","nonnative",NA,FALSE,FALSE
+"117","menyanthes_trifoliata",NA,"Y","WE","native",NA,FALSE,TRUE
+"118","myrica_gale",NA,"Y","WE","native",NA,FALSE,TRUE
+"119","myriophyllum_alterniflorum",NA,"Y","SV","native",NA,TRUE,TRUE
+"120","myriophyllum_farwellii",NA,"Y","SV","native",NA,TRUE,TRUE
+"121","myriophyllum_sibiricum",NA,"Y","SV","native",NA,TRUE,TRUE
+"122","myriophyllum_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"123","myriophyllum_spicatum",NA,"Y","SV","nonnative",NA,TRUE,FALSE
+"124","myriophyllum_spicatum_x_sibiricum",NA,"Y","SV","nonnative",NA,TRUE,FALSE
+"125","myriophyllum_tenellum",NA,"Y","SV","native",NA,TRUE,TRUE
+"126","myriophyllum_verticillatum",NA,"Y","SV","native",NA,TRUE,TRUE
+"127","najas_flexilis",NA,"Y","SV","native",NA,TRUE,TRUE
+"128","najas_gracillima",NA,"Y","SV","native",NA,TRUE,TRUE
+"129","najas_guadalupensis",NA,"Y","SV","native",NA,TRUE,TRUE
+"130","najas_marina",NA,"Y","SV","native",NA,TRUE,TRUE
+"131","najas_minor",NA,"Y","SV","nonnative",NA,TRUE,FALSE
+"132","najas_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"133","nasturtium_officinale",NA,"Y","E","native",NA,FALSE,TRUE
+"134","nelumbo_lutea",NA,"Y","F","native",NA,FALSE,TRUE
+"135","nitella_flexilis",NA,"Y","SA_N","native","nitella_sp_grp",TRUE,TRUE
+"136","nitella_furcata",NA,"Y","SA_N","native",NA,TRUE,TRUE
+"137","nitella_macounii",NA,"Y","SA_N","native",NA,TRUE,TRUE
+"138","nitella_mucronata",NA,"Y","SA_N","native",NA,TRUE,TRUE
+"139","nitella_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SA_N","native","nitella_sp_grp",TRUE,TRUE
+"140","nitella_tenuissima",NA,"Y","SA_N","native",NA,TRUE,TRUE
+"141","nitellopsis_obtusa",NA,"Y","SA_C","nonnative",NA,TRUE,FALSE
+"142","nitellopsis_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SA_C","nonnative",NA,TRUE,FALSE
+"143","nostoc_sp",NA,"Y","A","native",NA,FALSE,TRUE
+"144","nuphar_advena",NA,"Y","F","native",NA,FALSE,TRUE
+"145","nuphar_microphylla",NA,"Y","F","native",NA,FALSE,TRUE
+"146","nuphar_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","F","native",NA,FALSE,TRUE
+"147","nuphar_variegata",NA,"Y","F","native",NA,FALSE,TRUE
+"148","nymphaea_leibergii",NA,"Y","F","native",NA,FALSE,TRUE
+"149","nymphaea_odorata",NA,"Y","F","native",NA,FALSE,TRUE
+"150","nymphaea_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","F","native",NA,FALSE,TRUE
+"151","nymphaeaceae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","F","native",NA,FALSE,TRUE
+"152","persicaria_amphibia",NA,"Y","F","native",NA,FALSE,TRUE
+"153","persicaria_lapathifolia",NA,"Y","WE","native",NA,FALSE,TRUE
+"154","persicaria_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"155","phalaris_arundinacea",NA,"Y","WE","native",NA,FALSE,TRUE
+"156","phragmites_australis",NA,"Y","E","native",NA,FALSE,TRUE
+"157","phragmites_australis_americanus","Native subspecies","Y","E","native",NA,FALSE,TRUE
+"158","phragmites_australis_australis","Non-native subspecies","Y","E","nonnative",NA,FALSE,FALSE
+"159","phragmites_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","unknown",NA,FALSE,FALSE
+"160","poaceae_taxa","""_taxa"" indicates an unknown taxon within a given family, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"161","pontederia_cordata",NA,"Y","E","native",NA,FALSE,TRUE
+"162","potamogeton_alpinus",NA,"Y","SV","native",NA,TRUE,TRUE
+"163","potamogeton_amplifolius",NA,"Y","SV","native",NA,TRUE,TRUE
+"164","potamogeton_bicupulatus",NA,"Y","SV","native",NA,TRUE,TRUE
+"165","potamogeton_crispus",NA,"Y","SV","nonnative",NA,TRUE,FALSE
+"166","potamogeton_diversifolius",NA,"Y","SV","native",NA,TRUE,TRUE
+"167","potamogeton_epihydrus",NA,"Y","SV","native",NA,TRUE,TRUE
+"168","potamogeton_foliosus",NA,"Y","SV","native",NA,TRUE,TRUE
+"169","potamogeton_friesii",NA,"Y","SV","native",NA,TRUE,TRUE
+"170","potamogeton_gramineus",NA,"Y","SV","native",NA,TRUE,TRUE
+"171","potamogeton_hillii",NA,"Y","SV","native",NA,TRUE,TRUE
+"172","potamogeton_illinoensis",NA,"Y","SV","native",NA,TRUE,TRUE
+"173","potamogeton_natans",NA,"Y","F","native",NA,FALSE,TRUE
+"174","potamogeton_nodosus",NA,"Y","SV","native",NA,TRUE,TRUE
+"175","potamogeton_obtusifolius",NA,"Y","SV","native",NA,TRUE,TRUE
+"176","potamogeton_perfoliatus",NA,"Y","SV","native",NA,TRUE,TRUE
+"177","potamogeton_praelongus",NA,"Y","SV","native",NA,TRUE,TRUE
+"178","potamogeton_pulcher",NA,"Y","SV","native",NA,TRUE,TRUE
+"179","potamogeton_pusillus",NA,"Y","SV","native",NA,TRUE,TRUE
+"180","potamogeton_richardsonii",NA,"Y","SV","native",NA,TRUE,TRUE
+"181","potamogeton_robbinsii",NA,"Y","SV","native",NA,TRUE,TRUE
+"182","potamogeton_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"183","potamogeton_spirillus","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"184","potamogeton_strictifolius",NA,"Y","SV","native",NA,TRUE,TRUE
+"185","potamogeton_vaseyi",NA,"Y","SV","native",NA,TRUE,TRUE
+"186","potamogeton_zosteriformis",NA,"Y","SV","native",NA,TRUE,TRUE
+"187","ranunculus_aquatilis",NA,"Y","SV","native",NA,TRUE,TRUE
+"188","ranunculus_flabellaris",NA,"Y","SV","native",NA,TRUE,TRUE
+"189","ranunculus_flammula",NA,"Y","SV","native",NA,TRUE,TRUE
+"190","ranunculus_sceleratus",NA,"Y","WE","native",NA,FALSE,TRUE
+"191","ranunculus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"192","rhododendron_groenlandicum",NA,"Y","WE","native",NA,FALSE,TRUE
+"193","riccia_fluitans",NA,"Y","FF","native",NA,FALSE,TRUE
+"194","riccia_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","FF","native",NA,FALSE,TRUE
+"195","ricciocarpos_natans",NA,"Y","FF","native",NA,FALSE,TRUE
+"196","rumex_britannica",NA,"Y","WE","native",NA,FALSE,TRUE
+"197","ruppia_cirrhosa",NA,"Y","SV","native",NA,TRUE,TRUE
+"198","sagittaria_cristata",NA,"Y","E","native",NA,FALSE,TRUE
+"199","sagittaria_cuneata",NA,"Y","E","native",NA,FALSE,TRUE
+"200","sagittaria_graminea",NA,"Y","E","native",NA,FALSE,TRUE
+"201","sagittaria_latifolia",NA,"Y","E","native",NA,FALSE,TRUE
+"202","sagittaria_montevidensis",NA,"Y","E","native",NA,FALSE,TRUE
+"203","sagittaria_rigida",NA,"Y","E","native",NA,FALSE,TRUE
+"204","sagittaria_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"205","salix_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"206","schoenoplectus_acutus",NA,"Y","E","native",NA,FALSE,TRUE
+"207","schoenoplectus_heterochaetus",NA,"Y","E","native",NA,FALSE,TRUE
+"208","schoenoplectus_pungens",NA,"Y","E","native",NA,FALSE,TRUE
+"209","schoenoplectus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"210","schoenoplectus_subterminalis",NA,"Y","SV","native",NA,TRUE,TRUE
+"211","schoenoplectus_tabernaemontani",NA,"Y","E","native",NA,FALSE,TRUE
+"212","schoenoplectus_x_oblongus",NA,"Y","E","native",NA,FALSE,TRUE
+"213","scirpus_atrovirens",NA,"Y","WE","native",NA,FALSE,TRUE
+"214","scirpus_cyperinus",NA,"Y","WE","native",NA,FALSE,TRUE
+"215","scirpus_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"216","scirpus_validus",NA,"Y","WE","native",NA,FALSE,TRUE
+"217","scolochloa_festucacea",NA,"Y","WE","native",NA,FALSE,TRUE
+"218","scorpidium_scorpioides",NA,"Y","SV_M","native",NA,TRUE,TRUE
+"219","scutellaria_lateriflora",NA,"Y","WE","native",NA,FALSE,TRUE
+"220","scutellaria_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"221","sium_suave",NA,"Y","WE","native",NA,FALSE,TRUE
+"222","solanum_dulcamara",NA,"Y","WE","native",NA,FALSE,TRUE
+"223","solidago_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","nonnative",NA,FALSE,FALSE
+"224","sparganium_americanum",NA,"Y","E","native",NA,FALSE,TRUE
+"225","sparganium_angustifolium",NA,"Y","F","native",NA,FALSE,TRUE
+"226","sparganium_emersum",NA,"Y","F","native",NA,FALSE,TRUE
+"227","sparganium_eurycarpum",NA,"Y","E","native",NA,FALSE,TRUE
+"228","sparganium_fluctuans",NA,"Y","F","native",NA,FALSE,TRUE
+"229","sparganium_natans",NA,"Y","F","native",NA,FALSE,TRUE
+"230","sparganium_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"231","sphagnum_magellanicum",NA,"Y","WE","native",NA,FALSE,TRUE
+"232","sphagnum_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"233","spirodela_polyrrhiza",NA,"Y","FF","native",NA,FALSE,TRUE
+"234","spirodela_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","FF","native",NA,FALSE,TRUE
+"235","spirogyra_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","A","native",NA,FALSE,TRUE
+"236","stuckenia_filiformis",NA,"Y","SV","native",NA,TRUE,TRUE
+"237","stuckenia_pectinata",NA,"Y","SV","native",NA,TRUE,TRUE
+"238","stuckenia_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"239","stuckenia_vaginata",NA,"Y","SV","native",NA,TRUE,TRUE
+"240","thelypteris_palustris",NA,"Y","WE","native",NA,FALSE,TRUE
+"241","tolypella_intricata",NA,"Y","SA_N","native",NA,TRUE,TRUE
+"242","triadenum_fraseri",NA,"Y","WE","native",NA,FALSE,TRUE
+"243","typha_angustifolia",NA,"Y","E","nonnative",NA,FALSE,FALSE
+"244","typha_x_glauca",NA,"Y","E","nonnative",NA,FALSE,FALSE
+"245","typha_latifolia",NA,"Y","E","native",NA,FALSE,TRUE
+"246","typha_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
+"247","unk_sp","""Unknown species,"" as indicated by the original surveyor, not MAISRC","Y","UNKNOWN","unknown",NA,FALSE,FALSE
+"248","utricularia_geminiscapa",NA,"Y","SV","native",NA,TRUE,TRUE
+"249","utricularia_gibba",NA,"Y","SV","native",NA,TRUE,TRUE
+"250","utricularia_intermedia",NA,"Y","SV","native",NA,TRUE,TRUE
+"251","utricularia_macrorhiza",NA,"Y","SV","native","utricularia_vulgaris_grp",TRUE,TRUE
+"252","utricularia_minor",NA,"Y","SV","native",NA,TRUE,TRUE
+"253","utricularia_purpurea",NA,"Y","SV","native",NA,TRUE,TRUE
+"254","utricularia_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"255","utricularia_vulgaris",NA,"Y","SV","native","utricularia_vulgaris_grp",TRUE,TRUE
+"256","vallisneria_americana",NA,"Y","SV","native",NA,TRUE,TRUE
+"257","vallisneria_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","SV","native",NA,TRUE,TRUE
+"258","verbena_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","WE","native",NA,FALSE,TRUE
+"259","veronica_americana",NA,"Y","WE","native",NA,FALSE,TRUE
+"260","veronica_catenata",NA,"Y","SV","native",NA,TRUE,TRUE
+"261","wolffia_borealis",NA,"Y","FF","native",NA,FALSE,TRUE
+"262","wolffia_columbiana",NA,"Y","FF","native",NA,FALSE,TRUE
+"263","wolffia_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","FF","native",NA,FALSE,TRUE
+"264","zannichellia_palustris",NA,"Y","SV","native",NA,TRUE,TRUE
+"265","zizania_palustris",NA,"Y","E","native",NA,FALSE,TRUE
+"266","zizania_sp","""_sp"" indicates an unknown species within a given genus, as indicated by the surveyor, not MAISRC","Y","E","native",NA,FALSE,TRUE
